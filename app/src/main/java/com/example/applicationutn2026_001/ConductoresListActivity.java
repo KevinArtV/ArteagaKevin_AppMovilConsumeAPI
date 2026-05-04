@@ -74,7 +74,7 @@ public class ConductoresListActivity extends AppCompatActivity {
         }).start();
     }
 
-    // Adapter personalizado para la lista de conductores
+    // Adapter para la lista de conductores
     private class ConductorAdapter extends BaseAdapter {
 
         @Override
